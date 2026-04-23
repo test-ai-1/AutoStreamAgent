@@ -1,0 +1,28 @@
+{
+  "documents": [
+    {
+      "id": "pricing-basic",
+      "category": "pricing",
+      "title": "Basic Plan",
+      "content": "Basic Plan costs $29 per month. It includes 10 videos per month and supports 720p quality."
+    },
+    {
+      "id": "pricing-pro",
+      "category": "pricing",
+      "title": "Pro Plan",
+      "content": "Pro Plan costs $79 per month. It includes unlimited videos, 4K output, AI captions, and 24/7 support."
+    },
+    {
+      "id": "policy-refund",
+      "category": "policy",
+      "title": "Refund Policy",
+      "content": "AutoStream does not provide refunds after 7 days from purchase."
+    },
+    {
+      "id": "policy-support",
+      "category": "policy",
+      "title": "Support Policy",
+      "content": "24/7 support is available only for users on the Pro Plan."
+    }
+  ]
+}

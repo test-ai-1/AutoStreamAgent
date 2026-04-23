@@ -1,0 +1,701 @@
+2026-04-23 16:20:26,136 INFO agent.rag - Building FAISS index from knowledge base data\knowledge_base.json
+2026-04-23 16:20:30,729 INFO httpx - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-23 16:29:21,124 INFO sentence_transformers.base.model - No device provided, using cpu
+2026-04-23 16:29:21,959 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:29:21,975 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:22,003 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:22,376 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:29:22,415 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:22,468 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:22,485 INFO sentence_transformers.base.model - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-23 16:29:22,907 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:29:22,942 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:23,271 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:29:23,271 WARNING huggingface_hub.utils._http - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 16:29:23,300 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 16:29:23,318 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 16:29:23,612 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:29:23,631 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:24,035 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:29:24,046 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:24,069 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:24,343 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 16:29:24,647 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:29:24,662 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:24,684 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 16:29:25,035 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-04-23 16:29:25,349 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/xet-read-token/c9745ed1d9f207416be6d2e6f8de32d1f16199bf "HTTP/1.1 200 OK"
+2026-04-23 16:30:16,983 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 16:30:17,245 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 16:30:17,529 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 16:30:17,823 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 16:30:18,086 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:30:18,104 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:18,119 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:18,397 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:30:18,409 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:18,672 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:30:18,689 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:18,945 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:30:18,966 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:19,243 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 16:30:19,504 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 16:30:19,760 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:30:19,776 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/vocab.txt "HTTP/1.1 200 OK"
+2026-04-23 16:30:19,798 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/vocab.txt "HTTP/1.1 200 OK"
+2026-04-23 16:30:20,253 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:30:20,277 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:20,327 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:20,939 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-04-23 16:30:21,197 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:30:21,209 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:21,223 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:21,490 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-04-23 16:30:21,823 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 16:30:21,844 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:21,861 INFO httpx - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 16:30:22,140 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-23 16:30:22,155 INFO agent.rag - Building FAISS index from knowledge base data\knowledge_base.json
+2026-04-23 16:30:22,216 INFO faiss.loader - Loading faiss with AVX512 support.
+2026-04-23 16:30:22,218 INFO faiss.loader - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-04-23 16:30:22,218 INFO faiss.loader - Loading faiss with AVX2 support.
+2026-04-23 16:30:22,527 INFO faiss.loader - Successfully loaded faiss with AVX2 support.
+2026-04-23 16:30:25,557 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:25,578 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-level category of greetings and small talk.)
+2026-04-23 16:30:25,854 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:25,857 INFO root - User: Hi there!
+2026-04-23 16:30:25,857 INFO root - Assistant: Hi there, how can I help you today?
+2026-04-23 16:30:26,125 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:26,127 INFO agent.intent - Intent classified as product_query (user asks about pricing for AutoStream)
+2026-04-23 16:30:26,463 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:26,465 INFO root - User: Can you share pricing for AutoStream?
+2026-04-23 16:30:26,465 INFO root - Assistant: We have two main plans: our Basic Plan, which costs $29 per month and includes 10 videos per month in 720p quality, and our Pro Plan, which costs $79 per month and includes unlimited videos, 4K output, AI captions, and 24/7 support. Which one would you like to know more about?
+2026-04-23 16:30:26,744 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:26,745 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 16:30:26,911 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:26,913 INFO root - User: I want the Pro plan. How do I sign up?
+2026-04-23 16:30:26,914 INFO root - Assistant: Our Pro Plan is a great choice. Before we move forward, can you please tell me your name?
+2026-04-23 16:30:27,091 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:27,094 INFO root - User: John Carter
+2026-04-23 16:30:27,094 INFO root - Assistant: Hi John, thanks for choosing the Pro Plan. We're excited to have you on board. Before we proceed with the sign-up process, can you please share your email address with me?
+2026-04-23 16:30:27,316 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:27,318 INFO root - User: john.carter@example.com
+2026-04-23 16:30:27,319 INFO root - Assistant: Hi John, thanks for sharing your email address. Now, I just need to know what platform you're looking to use AutoStream on - is it a computer, mobile device, or something else?
+2026-04-23 16:30:27,323 INFO agent.tools - Lead captured successfully: John Carter, john.carter@example.com, Instagram
+2026-04-23 16:30:27,587 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:27,589 INFO root - User: Instagram
+2026-04-23 16:30:27,589 INFO root - Assistant: Hi John, thanks for letting me know you're planning to use AutoStream on Instagram. I've got all the necessary information from you so far. Before we proceed with the sign-up process, I just need to confirm your Instagram handle. Can you please share that with me?
+2026-04-23 16:30:28,170 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:28,172 INFO agent.intent - Intent classified as high_intent (shows purchase intent)
+2026-04-23 16:30:28,400 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:28,403 INFO root - User: I want to buy now
+2026-04-23 16:30:28,403 INFO root - Assistant: That's great to hear you're interested in buying now. To get started, could you please tell me your name?
+2026-04-23 16:30:28,721 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:28,723 INFO root - User: Sarah
+2026-04-23 16:30:28,723 INFO root - Assistant: Hi Sarah, thanks for letting me know your name. Now that we have that, I'd like to move forward with the next step. Could you please share your email address with me?
+2026-04-23 16:30:28,727 INFO root - User: sarah-at-mail.com
+2026-04-23 16:30:28,727 INFO root - Assistant: That email looks invalid. Please share a valid email address.
+2026-04-23 16:30:29,037 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:29,039 INFO root - User: sarah@mail.com
+2026-04-23 16:30:29,039 INFO root - Assistant: Hi Sarah, thanks for letting me know your email address. Now that we have that, I'd like to move forward with the next step. Could you please tell me what platform you're interested in using AutoStream on?
+2026-04-23 16:30:29,042 INFO agent.tools - Lead captured successfully: Sarah, sarah@mail.com, YouTube
+2026-04-23 16:30:30,224 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:30,227 INFO root - User: YouTube
+2026-04-23 16:30:30,227 INFO root - Assistant: Hi Sarah, thanks for letting me know you're interested in YouTube. Now that we have that, I'd like to move forward with the next step. Could you please tell me what type of plan you're looking for (e.g. personal, business, etc.)?
+2026-04-23 16:30:30,499 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:30,501 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-frequency greeting pattern.)
+2026-04-23 16:30:30,645 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:30,648 INFO root - User: Hello
+2026-04-23 16:30:30,648 INFO root - Assistant: Hi there, how can I help you today?
+2026-04-23 16:30:30,856 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:30,858 INFO agent.intent - Intent classified as product_query (user is asking about a specific product-related topic)
+2026-04-23 16:30:31,621 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:31,622 INFO root - User: What is your refund policy?
+2026-04-23 16:30:31,622 INFO root - Assistant: Our refund policy is pretty straightforward. We don't offer refunds after 7 days from purchase. If you have any other questions or concerns, feel free to ask!
+2026-04-23 16:30:31,664 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-23 16:30:31,665 INFO groq._base_client - Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-04-23 16:30:33,087 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:33,089 INFO agent.intent - Intent classified as greeting (The user message is a response to the assistant, indicating a lack of interest in proceeding with the conversation at the moment.)
+2026-04-23 16:30:33,137 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-23 16:30:33,137 INFO groq._base_client - Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-04-23 16:30:35,389 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:35,391 INFO root - User: Maybe later
+2026-04-23 16:30:35,392 INFO root - Assistant: It was nice chatting with you, but I'll catch you later then. Have a great day!
+2026-04-23 16:30:35,434 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-23 16:30:35,435 INFO groq._base_client - Retrying request to /openai/v1/chat/completions in 5.000000 seconds
+2026-04-23 16:30:40,685 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:40,688 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 16:30:40,793 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-23 16:30:40,794 INFO groq._base_client - Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-04-23 16:30:44,054 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:44,055 INFO root - User: I want to sign up now
+2026-04-23 16:30:44,055 INFO root - Assistant: I'd be happy to help you sign up. Can you please tell me your name?
+2026-04-23 16:30:44,098 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-23 16:30:44,099 INFO groq._base_client - Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-04-23 16:30:46,374 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:46,375 INFO root - User: Mike
+2026-04-23 16:30:46,375 INFO root - Assistant: Hi Mike, great to hear you're interested in signing up. I've got you down as Mike. What's your email address?
+2026-04-23 16:30:46,421 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-23 16:30:46,422 INFO groq._base_client - Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-04-23 16:30:49,610 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:49,612 INFO root - User: mike@mail.com
+2026-04-23 16:30:49,612 INFO root - Assistant: Now that we have your name and email, can you please tell me what platform you're interested in using AutoStream on?
+2026-04-23 16:30:49,616 INFO agent.tools - Lead captured successfully: Mike, mike@mail.com, TikTok
+2026-04-23 16:30:49,667 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-23 16:30:49,667 INFO groq._base_client - Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-04-23 16:30:53,035 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 16:30:53,037 INFO root - User: TikTok
+2026-04-23 16:30:53,037 INFO root - Assistant: Hi Mike, thanks for sharing that with me. I've got your name, email, and platform down as TikTok. I'm excited to help you get started with AutoStream. Can you please tell me what made you interested in AutoStream today?
+2026-04-23 18:10:39,826 INFO sentence_transformers.base.model - No device provided, using cpu
+2026-04-23 18:10:40,696 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:40,698 WARNING huggingface_hub.utils._http - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 18:10:40,731 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:41,048 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:41,070 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:41,082 INFO sentence_transformers.base.model - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-23 18:10:41,353 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:41,389 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:41,656 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:41,673 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 18:10:41,979 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:41,995 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:42,307 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:42,332 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:42,617 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:10:42,903 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:42,920 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:43,614 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:10:43,958 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:10:44,297 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:10:44,575 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:10:44,872 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:44,888 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:45,182 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:45,223 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:45,485 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:45,512 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:45,791 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:45,816 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:46,100 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 18:10:46,366 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 18:10:46,710 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:10:46,725 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 18:10:47,006 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-23 18:10:47,017 INFO agent.rag - Loading FAISS index from data\faiss_index
+2026-04-23 18:10:47,023 INFO faiss.loader - Loading faiss with AVX512 support.
+2026-04-23 18:10:47,023 INFO faiss.loader - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-04-23 18:10:47,023 INFO faiss.loader - Loading faiss with AVX2 support.
+2026-04-23 18:10:47,105 INFO faiss.loader - Successfully loaded faiss with AVX2 support.
+2026-04-23 18:11:01,525 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:11:01,546 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-level category of greetings and small talk.)
+2026-04-23 18:11:01,777 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:11:01,778 INFO root - User: hi there
+2026-04-23 18:11:01,778 INFO root - Assistant: Hi there, how can I help you today?
+2026-04-23 18:11:19,596 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:11:19,597 INFO agent.intent - Intent classified as product_query (user is asking about pricing for AutoStream)
+2026-04-23 18:11:20,041 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:11:20,043 INFO root - User: can u share pricing for AutoStream
+2026-04-23 18:11:20,043 INFO root - Assistant: Hi there, how can I help you today?
+
+We have two main plans: our Basic Plan and our Pro Plan. 
+
+Our Basic Plan costs $29 per month and includes 10 videos per month, with a resolution of 720p. 
+
+Our Pro Plan costs $79 per month and includes unlimited videos, 4K output, AI-powered captions, and 24/7 support.
+
+Would you like to know more about either of these plans or is there something else I can help you with?
+2026-04-23 18:11:53,094 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:11:53,097 INFO agent.intent - Intent classified as product_query (user is asking for more information about a specific product plan)
+2026-04-23 18:11:53,457 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:11:53,460 INFO root - User: tell more about basic plan
+2026-04-23 18:11:53,460 INFO root - Assistant: Our Basic Plan is a great option for those who want to get started with AutoStream. For $29 per month, you'll get 10 videos per month, with a resolution of 720p. This plan is perfect for small projects or personal use. 
+
+Is there anything specific you'd like to know about the Basic Plan, or would you like to compare it to our Pro Plan?
+2026-04-23 18:12:23,980 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:12:23,983 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:12:24,411 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:12:24,413 INFO root - User: i want the pro plan, how to sign up
+2026-04-23 18:12:24,413 INFO root - Assistant: Our Pro Plan is a fantastic choice for those who need more advanced features. Before we proceed, I just need to confirm your name so I can better assist you. What's your name?
+2026-04-23 18:12:30,451 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:12:30,453 INFO root - User: john
+2026-04-23 18:12:30,453 INFO root - Assistant: Hi John, great choice on the Pro Plan. I've got you down as the lead, but I still need to collect a few more details to move forward with the sign-up process. Can you please share your email address with me?
+2026-04-23 18:12:57,852 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:12:57,854 INFO root - User: abcd@hotmail.com
+2026-04-23 18:12:57,854 INFO root - Assistant: Hi John, thanks for sharing your email address. I've got that noted down. Next, I just need to confirm the platform you'll be using AutoStream on. Is it for a personal project, a business, or something else?
+2026-04-23 18:13:14,377 INFO agent.tools - Lead captured successfully: john, abcd@hotmail.com, a personal project
+2026-04-23 18:13:14,979 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:13:14,982 INFO root - User: a personal project
+2026-04-23 18:13:14,982 INFO root - Assistant: Hi John, thanks for confirming the platform as a personal project. I've got all the necessary details so far. I just need to confirm your budget for the Pro Plan. What's your estimated monthly budget for AutoStream?
+2026-04-23 18:13:35,873 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:13:35,877 INFO agent.intent - Intent classified as high_intent (shows purchase intent with a specific budget)
+2026-04-23 18:13:36,250 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:13:36,253 INFO root - User: $50
+2026-04-23 18:13:36,253 INFO root - Assistant: Hi John, thanks for sharing your estimated monthly budget for the Pro Plan. I've got all the necessary details so far. However, I need to check the details of our Pro Plan pricing to ensure I provide you with the most accurate information. Can you please confirm if you have any specific requirements or features in mind for your personal project that might affect the pricing?
+2026-04-23 18:13:53,480 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:13:53,483 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:13:53,992 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:13:53,995 INFO root - User: no just normal
+2026-04-23 18:13:53,995 INFO root - Assistant: Hi John, thanks for letting me know you don't have any specific requirements or features in mind for your personal project. Based on the information you've provided, I just need to confirm the payment method for the Pro Plan. Do you have a preferred payment method, such as credit card or bank transfer?
+2026-04-23 18:14:12,333 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:14:12,334 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:14:12,697 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:14:12,699 INFO root - User: credit card
+2026-04-23 18:14:12,699 INFO root - Assistant: Hi John, thanks for letting me know your preferred payment method is a credit card. I've got all the necessary details so far. I'm going to check on the final details of our Pro Plan pricing and availability. Can you please confirm your expected start date for the service?
+2026-04-23 18:14:29,912 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:14:29,915 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:14:30,952 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:14:30,954 INFO root - User: next month
+2026-04-23 18:14:30,954 INFO root - Assistant: Hi John, thanks for letting me know your expected start date for the service. I've got all the necessary details so far. I'm going to check on the final details of our Pro Plan pricing and availability. However, I do need to confirm if you have a preferred credit card type, such as Visa, Mastercard, or Amex?
+2026-04-23 18:14:43,016 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:14:43,018 INFO agent.intent - Intent classified as product_query (user is providing additional information about their payment method)
+2026-04-23 18:14:43,463 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:14:43,465 INFO root - User: visa
+2026-04-23 18:14:43,465 INFO root - Assistant: Hi John, thanks for letting me know your preferred credit card type is Visa. I've got all the necessary details so far. I'm going to check on the final details of our Pro Plan pricing and availability. However, I do need to confirm the billing address associated with your credit card. Can you please provide the billing address for your Visa card?
+2026-04-23 18:32:12,717 INFO sentence_transformers.base.model - No device provided, using cpu
+2026-04-23 18:32:13,485 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:13,501 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:13,755 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:13,756 WARNING huggingface_hub.utils._http - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 18:32:13,774 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:13,777 INFO sentence_transformers.base.model - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-23 18:32:14,053 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:14,066 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:14,325 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:14,338 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 18:32:14,603 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:14,614 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:14,890 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:14,909 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:15,183 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:32:15,460 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:15,476 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:16,020 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:32:16,283 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:32:16,539 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:32:16,796 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:32:17,062 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:17,074 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:17,350 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:17,370 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:17,634 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:17,645 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:17,917 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:17,932 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:18,200 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 18:32:18,481 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 18:32:18,876 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:32:18,895 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 18:32:19,168 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-23 18:32:19,175 INFO agent.rag - Loading FAISS index from data\faiss_index
+2026-04-23 18:32:19,179 INFO faiss.loader - Loading faiss with AVX512 support.
+2026-04-23 18:32:19,179 INFO faiss.loader - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-04-23 18:32:19,179 INFO faiss.loader - Loading faiss with AVX2 support.
+2026-04-23 18:32:19,204 INFO faiss.loader - Successfully loaded faiss with AVX2 support.
+2026-04-23 18:32:21,189 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:21,207 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-level category of greetings and small talk.)
+2026-04-23 18:32:21,208 INFO root - User: Hi there!
+2026-04-23 18:32:21,209 INFO root - Assistant: Hi! I can help with AutoStream pricing, features, and signup. What would you like to know?
+2026-04-23 18:32:21,456 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:21,457 INFO agent.intent - Intent classified as product_query (user asks about pricing for AutoStream)
+2026-04-23 18:32:22,296 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:22,299 INFO root - User: Can you share pricing for AutoStream?
+2026-04-23 18:32:22,300 INFO root - Assistant: Our pricing plans are as follows: the Basic Plan costs $29 per month and includes 10 videos per month, while the Pro Plan costs $79 per month and includes unlimited videos. The Pro Plan also offers 4K output, AI captions, and 24/7 support.
+2026-04-23 18:32:22,653 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:22,654 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:32:22,656 INFO root - User: I want the Pro plan. How do I sign up?
+2026-04-23 18:32:22,656 INFO root - Assistant: Great, I can help with signup. What is your full name?
+2026-04-23 18:32:22,659 INFO root - User: John Carter
+2026-04-23 18:32:22,659 INFO root - Assistant: Thanks. What is your best email address?
+2026-04-23 18:32:22,662 INFO root - User: john.carter@example.com
+2026-04-23 18:32:22,662 INFO root - Assistant: Got it. Which platform are you using AutoStream for (e.g., Instagram, YouTube, TikTok)?
+2026-04-23 18:32:22,665 INFO agent.tools - Lead captured successfully: John Carter, john.carter@example.com, Instagram
+2026-04-23 18:32:22,667 INFO root - User: Instagram
+2026-04-23 18:32:22,667 INFO root - Assistant: Perfect - your details are submitted successfully. Our team will contact you shortly.
+2026-04-23 18:32:22,899 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:22,901 INFO agent.intent - Intent classified as high_intent (shows purchase intent)
+2026-04-23 18:32:22,903 INFO root - User: I want to buy now
+2026-04-23 18:32:22,903 INFO root - Assistant: Great, I can help with signup. What is your full name?
+2026-04-23 18:32:22,906 INFO root - User: Sarah
+2026-04-23 18:32:22,906 INFO root - Assistant: Thanks. What is your best email address?
+2026-04-23 18:32:22,908 INFO root - User: sarah-at-mail.com
+2026-04-23 18:32:22,908 INFO root - Assistant: That email looks invalid. Please share a valid email address.
+2026-04-23 18:32:22,911 INFO root - User: sarah@mail.com
+2026-04-23 18:32:22,911 INFO root - Assistant: Got it. Which platform are you using AutoStream for (e.g., Instagram, YouTube, TikTok)?
+2026-04-23 18:32:22,913 INFO agent.tools - Lead captured successfully: Sarah, sarah@mail.com, YouTube
+2026-04-23 18:32:22,914 INFO root - User: YouTube
+2026-04-23 18:32:22,914 INFO root - Assistant: Perfect - your details are submitted successfully. Our team will contact you shortly.
+2026-04-23 18:32:23,164 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:23,166 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-frequency greeting pattern.)
+2026-04-23 18:32:23,167 INFO root - User: Hello
+2026-04-23 18:32:23,167 INFO root - Assistant: Hi! I can help with AutoStream pricing, features, and signup. What would you like to know?
+2026-04-23 18:32:24,283 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:24,285 INFO agent.intent - Intent classified as product_query (user is asking about refund policy, which is a product-related question)
+2026-04-23 18:32:24,464 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:24,466 INFO root - User: What is your refund policy?
+2026-04-23 18:32:24,466 INFO root - Assistant: Our refund policy is clear: we do not provide refunds after 7 days from purchase. If you have any issues with your purchase, please contact our support team.
+2026-04-23 18:32:24,647 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:24,649 INFO agent.intent - Intent classified as greeting (user is expressing uncertainty or hesitation)
+2026-04-23 18:32:24,650 INFO root - User: Maybe later
+2026-04-23 18:32:24,650 INFO root - Assistant: Hi! I can help with AutoStream pricing, features, and signup. What would you like to know?
+2026-04-23 18:32:25,059 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:32:25,062 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:32:25,063 INFO root - User: I want to sign up now
+2026-04-23 18:32:25,063 INFO root - Assistant: Great, I can help with signup. What is your full name?
+2026-04-23 18:32:25,066 INFO root - User: Mike
+2026-04-23 18:32:25,066 INFO root - Assistant: Thanks. What is your best email address?
+2026-04-23 18:32:25,069 INFO root - User: mike@mail.com
+2026-04-23 18:32:25,069 INFO root - Assistant: Got it. Which platform are you using AutoStream for (e.g., Instagram, YouTube, TikTok)?
+2026-04-23 18:32:25,072 INFO agent.tools - Lead captured successfully: Mike, mike@mail.com, TikTok
+2026-04-23 18:32:25,073 INFO root - User: TikTok
+2026-04-23 18:32:25,073 INFO root - Assistant: Perfect - your details are submitted successfully. Our team will contact you shortly.
+2026-04-23 18:33:03,656 INFO sentence_transformers.base.model - No device provided, using cpu
+2026-04-23 18:33:04,499 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:04,517 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:04,795 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:04,813 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:04,816 INFO sentence_transformers.base.model - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-23 18:33:05,077 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:05,078 WARNING huggingface_hub.utils._http - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 18:33:05,097 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:05,364 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:05,385 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 18:33:05,651 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:05,666 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:05,925 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:05,942 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:06,207 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:33:06,606 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:06,635 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:07,095 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:33:07,391 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:33:07,655 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:33:07,923 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:33:08,192 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:08,219 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:08,495 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:08,508 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:08,774 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:08,791 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:09,065 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:09,078 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:09,346 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 18:33:09,610 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 18:33:09,964 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:33:10,038 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 18:33:10,336 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-23 18:33:10,350 INFO agent.rag - Loading FAISS index from data\faiss_index
+2026-04-23 18:33:10,354 INFO faiss.loader - Loading faiss with AVX512 support.
+2026-04-23 18:33:10,354 INFO faiss.loader - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-04-23 18:33:10,354 INFO faiss.loader - Loading faiss with AVX2 support.
+2026-04-23 18:33:10,378 INFO faiss.loader - Successfully loaded faiss with AVX2 support.
+2026-04-23 18:33:21,497 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:33:21,514 INFO agent.intent - Intent classified as greeting (opening message)
+2026-04-23 18:33:21,515 INFO root - User: hey
+2026-04-23 18:33:21,516 INFO root - Assistant: Hi! I can help with AutoStream pricing, features, and signup. What would you like to know?
+2026-04-23 18:33:35,902 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:33:35,904 INFO agent.intent - Intent classified as product_query (user asks about pricing for AutoStream)
+2026-04-23 18:33:36,168 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:33:36,170 INFO root - User: can u tell me the pricing for AutoStream
+2026-04-23 18:33:36,170 INFO root - Assistant: Our pricing plans are as follows: the Basic Plan costs $29 per month and includes 10 videos per month with 720p quality, while the Pro Plan costs $79 per month and includes unlimited videos, 4K output, AI captions, and 24/7 support. There is no free plan available.
+2026-04-23 18:33:48,886 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:33:48,888 INFO agent.intent - Intent classified as product_query (user is asking for more information about a specific product plan)
+2026-04-23 18:33:49,164 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:33:49,166 INFO root - User: describe about basic plan
+2026-04-23 18:33:49,166 INFO root - Assistant: The Basic Plan costs $29 per month and includes 10 videos per month with 720p quality. It's a great option for those who need a simple video solution. However, keep in mind that 24/7 support is not included with this plan.
+2026-04-23 18:33:56,843 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:33:56,846 INFO agent.intent - Intent classified as high_intent (shows purchase intent)
+2026-04-23 18:33:56,848 INFO root - User: ok. i want it
+2026-04-23 18:33:56,848 INFO root - Assistant: Great, I can help with signup. What is your full name?
+2026-04-23 18:34:02,665 INFO root - User: john
+2026-04-23 18:34:02,665 INFO root - Assistant: Thanks. What is your best email address?
+2026-04-23 18:34:11,787 INFO root - User: john@hotmail.com
+2026-04-23 18:34:11,787 INFO root - Assistant: Got it. Which platform are you using AutoStream for (e.g., Instagram, YouTube, TikTok)?
+2026-04-23 18:34:19,963 INFO agent.tools - Lead captured successfully: john, john@hotmail.com, youtube
+2026-04-23 18:34:19,964 INFO root - User: youtube
+2026-04-23 18:34:19,966 INFO root - Assistant: Perfect - your details are submitted successfully. Our team will contact you shortly.
+2026-04-23 18:34:29,757 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:34:29,759 INFO agent.intent - Intent classified as greeting (user is expressing gratitude)
+2026-04-23 18:34:29,760 INFO root - User: thanks
+2026-04-23 18:34:29,761 INFO root - Assistant: Hi! I can help with AutoStream pricing, features, and signup. What would you like to know?
+2026-04-23 18:35:06,306 INFO sentence_transformers.base.model - No device provided, using cpu
+2026-04-23 18:35:06,997 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:06,999 WARNING huggingface_hub.utils._http - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 18:35:07,011 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:07,279 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:07,309 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:07,312 INFO sentence_transformers.base.model - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-23 18:35:07,571 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:07,591 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:07,867 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:07,886 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 18:35:08,156 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:08,174 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:08,438 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:08,451 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:09,066 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:35:09,470 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:09,546 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:10,195 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:35:10,485 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:35:10,753 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:35:11,013 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:35:11,267 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:11,283 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:11,536 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:11,556 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:11,815 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:11,826 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:12,087 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:12,111 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:12,377 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 18:35:12,916 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 18:35:13,246 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:35:13,259 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 18:35:13,536 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-23 18:35:13,543 INFO agent.rag - Loading FAISS index from data\faiss_index
+2026-04-23 18:35:13,547 INFO faiss.loader - Loading faiss with AVX512 support.
+2026-04-23 18:35:13,548 INFO faiss.loader - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-04-23 18:35:13,548 INFO faiss.loader - Loading faiss with AVX2 support.
+2026-04-23 18:35:13,574 INFO faiss.loader - Successfully loaded faiss with AVX2 support.
+2026-04-23 18:35:15,462 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:15,481 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-level category of greetings and small talk.)
+2026-04-23 18:35:15,482 INFO root - User: Hi there!
+2026-04-23 18:35:15,482 INFO root - Assistant: Hi! I can help with AutoStream pricing, features, and signup. What would you like to know?
+2026-04-23 18:35:16,099 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:16,100 INFO agent.intent - Intent classified as product_query (user asks about pricing for AutoStream)
+2026-04-23 18:35:16,476 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:16,479 INFO root - User: Can you share pricing for AutoStream?
+2026-04-23 18:35:16,479 INFO root - Assistant: AutoStream's pricing plans are as follows: the Basic Plan costs $29 per month with 10 videos and 720p quality, and the Pro Plan costs $79 per month with unlimited videos, 4K output, AI captions, and 24/7 support. There is no free plan.
+2026-04-23 18:35:16,681 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:16,683 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:35:16,686 INFO root - User: I want the Pro plan. How do I sign up?
+2026-04-23 18:35:16,686 INFO root - Assistant: Great, I can help with signup. What is your full name?
+2026-04-23 18:35:16,689 INFO root - User: John Carter
+2026-04-23 18:35:16,689 INFO root - Assistant: Thanks. What is your best email address?
+2026-04-23 18:35:16,692 INFO root - User: john.carter@example.com
+2026-04-23 18:35:16,692 INFO root - Assistant: Got it. Which platform are you using AutoStream for (e.g., Instagram, YouTube, TikTok)?
+2026-04-23 18:35:16,694 INFO agent.tools - Lead captured successfully: John Carter, john.carter@example.com, Instagram
+2026-04-23 18:35:16,695 INFO root - User: Instagram
+2026-04-23 18:35:16,695 INFO root - Assistant: Perfect - your details are submitted successfully. Our team will contact you shortly.
+2026-04-23 18:35:18,340 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:18,342 INFO agent.intent - Intent classified as high_intent (shows purchase intent)
+2026-04-23 18:35:18,344 INFO root - User: I want to buy now
+2026-04-23 18:35:18,344 INFO root - Assistant: Great, I can help with signup. What is your full name?
+2026-04-23 18:35:18,346 INFO root - User: Sarah
+2026-04-23 18:35:18,347 INFO root - Assistant: Thanks. What is your best email address?
+2026-04-23 18:35:18,349 INFO root - User: sarah-at-mail.com
+2026-04-23 18:35:18,349 INFO root - Assistant: That email looks invalid. Please share a valid email address.
+2026-04-23 18:35:18,352 INFO root - User: sarah@mail.com
+2026-04-23 18:35:18,352 INFO root - Assistant: Got it. Which platform are you using AutoStream for (e.g., Instagram, YouTube, TikTok)?
+2026-04-23 18:35:18,355 INFO agent.tools - Lead captured successfully: Sarah, sarah@mail.com, YouTube
+2026-04-23 18:35:18,356 INFO root - User: YouTube
+2026-04-23 18:35:18,356 INFO root - Assistant: Perfect - your details are submitted successfully. Our team will contact you shortly.
+2026-04-23 18:35:18,524 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:18,527 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-frequency greeting pattern.)
+2026-04-23 18:35:18,528 INFO root - User: Hello
+2026-04-23 18:35:18,529 INFO root - Assistant: Hi! I can help with AutoStream pricing, features, and signup. What would you like to know?
+2026-04-23 18:35:18,701 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:18,703 INFO agent.intent - Intent classified as product_query (user is asking about refund policy, which is a product-related question)
+2026-04-23 18:35:19,005 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:19,006 INFO root - User: What is your refund policy?
+2026-04-23 18:35:19,007 INFO root - Assistant: AutoStream's refund policy is that no refunds are provided after 7 days from purchase. If you have any issues with your purchase, please let me know what's not meeting your expectations.
+2026-04-23 18:35:19,166 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:19,167 INFO agent.intent - Intent classified as greeting (user is expressing uncertainty or hesitation)
+2026-04-23 18:35:19,170 INFO root - User: Maybe later
+2026-04-23 18:35:19,170 INFO root - Assistant: Hi! I can help with AutoStream pricing, features, and signup. What would you like to know?
+2026-04-23 18:35:19,529 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:35:19,532 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:35:19,535 INFO root - User: I want to sign up now
+2026-04-23 18:35:19,535 INFO root - Assistant: Great, I can help with signup. What is your full name?
+2026-04-23 18:35:19,537 INFO root - User: Mike
+2026-04-23 18:35:19,537 INFO root - Assistant: Thanks. What is your best email address?
+2026-04-23 18:35:19,540 INFO root - User: mike@mail.com
+2026-04-23 18:35:19,540 INFO root - Assistant: Got it. Which platform are you using AutoStream for (e.g., Instagram, YouTube, TikTok)?
+2026-04-23 18:35:19,542 INFO agent.tools - Lead captured successfully: Mike, mike@mail.com, TikTok
+2026-04-23 18:35:19,543 INFO root - User: TikTok
+2026-04-23 18:35:19,543 INFO root - Assistant: Perfect - your details are submitted successfully. Our team will contact you shortly.
+2026-04-23 18:39:48,310 INFO sentence_transformers.base.model - No device provided, using cpu
+2026-04-23 18:39:48,996 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:48,997 WARNING huggingface_hub.utils._http - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 18:39:49,020 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:49,283 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:49,303 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:49,306 INFO sentence_transformers.base.model - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-23 18:39:49,563 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:49,580 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:49,846 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:49,875 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 18:39:50,208 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:50,225 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:50,490 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:50,511 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:50,775 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:39:51,169 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:51,183 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:51,598 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:39:51,863 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:39:52,131 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:39:52,396 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:39:52,659 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:52,676 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:52,936 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:52,949 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:53,211 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:53,229 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:53,495 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:53,510 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:53,795 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 18:39:54,076 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 18:39:54,404 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:39:54,417 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 18:39:54,691 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-23 18:39:54,699 INFO agent.rag - Loading FAISS index from data\faiss_index
+2026-04-23 18:39:54,702 INFO faiss.loader - Loading faiss with AVX512 support.
+2026-04-23 18:39:54,702 INFO faiss.loader - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-04-23 18:39:54,702 INFO faiss.loader - Loading faiss with AVX2 support.
+2026-04-23 18:39:54,727 INFO faiss.loader - Successfully loaded faiss with AVX2 support.
+2026-04-23 18:40:05,247 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:40:05,265 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-frequency greeting pattern.)
+2026-04-23 18:40:05,266 INFO root - User: hey
+2026-04-23 18:40:05,267 INFO root - Assistant: Hey, great to have you here. I can help you find the best AutoStream plan in minutes - want pricing, features, or a quick recommendation?
+2026-04-23 18:40:19,351 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:40:19,353 INFO agent.intent - Intent classified as product_query (user asks about AutoStream pricing)
+2026-04-23 18:40:19,894 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:40:19,896 INFO root - User: tell me about AutoStream pricing
+2026-04-23 18:40:19,896 INFO root - Assistant: Our pricing is designed to deliver exceptional value to creators like you. We offer two plans: the Basic Plan at $29/month for 10 videos in 720p quality, and the Pro Plan at $79/month for unlimited videos, 4K output, AI captions, and top-notch support. The Pro Plan is ideal for those who need advanced features and high-quality output.
+
+Would you like to explore the Pro Plan further?
+2026-04-23 18:40:31,218 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:40:31,220 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:40:31,222 INFO root - User: yes
+2026-04-23 18:40:31,222 INFO root - Assistant: Awesome choice, let's get you set up. What is your full name?
+2026-04-23 18:40:37,113 INFO root - User: john
+2026-04-23 18:40:37,113 INFO root - Assistant: Perfect, you are one step away. What is your best email address?
+2026-04-23 18:40:46,502 INFO root - User: johnthedon@gmail.com
+2026-04-23 18:40:46,502 INFO root - Assistant: Great. Which platform are you focused on right now (Instagram, YouTube, or TikTok)?
+2026-04-23 18:40:53,844 INFO agent.tools - Lead captured successfully: john, johnthedon@gmail.com, insta
+2026-04-23 18:40:53,845 INFO root - User: insta
+2026-04-23 18:40:53,845 INFO root - Assistant: Excellent, your details are in. Our team will reach out shortly and help you pick the fastest path to results.
+2026-04-23 18:41:11,734 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:41:11,736 INFO agent.intent - Intent classified as product_query (user asks about additional features)
+2026-04-23 18:41:13,494 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:41:13,496 INFO root - User: thanks. any more feature you wanna discuss
+2026-04-23 18:41:13,496 INFO root - Assistant: We've got some exciting features to dive into. One of our most popular features is AI captions, which can save you hours of time and make your content more accessible to a wider audience. Additionally, our 4K output ensures your videos look stunning on any device.
+
+Want to know which plan is best for your video needs?
+2026-04-23 18:41:25,111 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:41:25,114 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:41:25,115 INFO root - User: ya sure
+2026-04-23 18:41:25,115 INFO root - Assistant: Your signup details are already submitted. If you want, I can still help you compare plans so you choose the most profitable one.
+2026-04-23 18:41:32,177 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:41:32,179 INFO agent.intent - Intent classified as high_intent (shows readiness to proceed with the signup process)
+2026-04-23 18:41:32,180 INFO root - User: ok
+2026-04-23 18:41:32,180 INFO root - Assistant: Your signup details are already submitted. If you want, I can still help you compare plans so you choose the most profitable one.
+2026-04-23 18:42:09,428 INFO sentence_transformers.base.model - No device provided, using cpu
+2026-04-23 18:42:10,099 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:10,100 WARNING huggingface_hub.utils._http - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 18:42:10,114 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:10,380 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:10,407 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:10,409 INFO sentence_transformers.base.model - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-23 18:42:10,678 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:10,698 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:10,958 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:10,975 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-04-23 18:42:11,233 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:11,249 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:11,513 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:11,537 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:11,792 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:42:12,184 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:12,195 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:12,624 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:42:12,914 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:42:13,179 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:42:13,445 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 18:42:13,721 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:13,732 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:14,005 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:14,019 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:14,302 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:14,325 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:14,599 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:14,620 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:14,894 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 18:42:15,158 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 18:42:15,566 INFO httpx - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 18:42:15,579 INFO httpx - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-04-23 18:42:15,848 INFO httpx - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-04-23 18:42:15,856 INFO agent.rag - Loading FAISS index from data\faiss_index
+2026-04-23 18:42:15,859 INFO faiss.loader - Loading faiss with AVX512 support.
+2026-04-23 18:42:15,859 INFO faiss.loader - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-04-23 18:42:15,860 INFO faiss.loader - Loading faiss with AVX2 support.
+2026-04-23 18:42:15,886 INFO faiss.loader - Successfully loaded faiss with AVX2 support.
+2026-04-23 18:42:17,659 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:17,696 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-level category of greetings and small talk.)
+2026-04-23 18:42:17,698 INFO root - User: Hi there!
+2026-04-23 18:42:17,698 INFO root - Assistant: Hey, great to have you here. I can help you find the best AutoStream plan in minutes - want pricing, features, or a quick recommendation?
+2026-04-23 18:42:17,848 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:17,850 INFO agent.intent - Intent classified as product_query (user asks about pricing for AutoStream)
+2026-04-23 18:42:18,142 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:18,165 INFO root - User: Can you share pricing for AutoStream?
+2026-04-23 18:42:18,165 INFO root - Assistant: Our pricing plans are designed to fit your needs. We offer a Basic Plan for $29/month, perfect for small creators, and a Pro Plan for $79/month, ideal for professionals who need advanced features. The Pro Plan unlocks unlimited videos, 4K quality, and AI-powered captions.
+
+Want the best-fit plan for your content creation needs?
+2026-04-23 18:42:18,591 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:18,593 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:42:18,596 INFO root - User: I want the Pro plan. How do I sign up?
+2026-04-23 18:42:18,596 INFO root - Assistant: Awesome choice, let's get you set up. What is your full name?
+2026-04-23 18:42:18,598 INFO root - User: John Carter
+2026-04-23 18:42:18,598 INFO root - Assistant: Perfect, you are one step away. What is your best email address?
+2026-04-23 18:42:18,601 INFO root - User: john.carter@example.com
+2026-04-23 18:42:18,601 INFO root - Assistant: Great. Which platform are you focused on right now (Instagram, YouTube, or TikTok)?
+2026-04-23 18:42:18,604 INFO agent.tools - Lead captured successfully: John Carter, john.carter@example.com, Instagram
+2026-04-23 18:42:18,606 INFO root - User: Instagram
+2026-04-23 18:42:18,606 INFO root - Assistant: Excellent, your details are in. Our team will reach out shortly and help you pick the fastest path to results.
+2026-04-23 18:42:18,866 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:18,868 INFO agent.intent - Intent classified as high_intent (shows purchase intent)
+2026-04-23 18:42:18,870 INFO root - User: I want to buy now
+2026-04-23 18:42:18,870 INFO root - Assistant: Awesome choice, let's get you set up. What is your full name?
+2026-04-23 18:42:18,873 INFO root - User: Sarah
+2026-04-23 18:42:18,873 INFO root - Assistant: Perfect, you are one step away. What is your best email address?
+2026-04-23 18:42:18,875 INFO root - User: sarah-at-mail.com
+2026-04-23 18:42:18,876 INFO root - Assistant: That email looks invalid. Please share a valid email address.
+2026-04-23 18:42:18,878 INFO root - User: sarah@mail.com
+2026-04-23 18:42:18,879 INFO root - Assistant: Great. Which platform are you focused on right now (Instagram, YouTube, or TikTok)?
+2026-04-23 18:42:18,881 INFO agent.tools - Lead captured successfully: Sarah, sarah@mail.com, YouTube
+2026-04-23 18:42:18,883 INFO root - User: YouTube
+2026-04-23 18:42:18,883 INFO root - Assistant: Excellent, your details are in. Our team will reach out shortly and help you pick the fastest path to results.
+2026-04-23 18:42:19,111 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:19,113 INFO agent.intent - Intent classified as greeting (The user message is a greeting, matching the high-frequency greeting pattern.)
+2026-04-23 18:42:19,115 INFO root - User: Hello
+2026-04-23 18:42:19,115 INFO root - Assistant: Hey, great to have you here. I can help you find the best AutoStream plan in minutes - want pricing, features, or a quick recommendation?
+2026-04-23 18:42:19,292 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:19,293 INFO agent.intent - Intent classified as product_query (user is asking about a specific product feature)
+2026-04-23 18:42:19,513 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:19,520 INFO root - User: What is your refund policy?
+2026-04-23 18:42:19,520 INFO root - Assistant: Our refund policy is designed to ensure you get the most out of your AutoStream experience. We offer a 7-day money-back guarantee, so you can try us risk-free. If you're not satisfied, we'll provide a full refund within that timeframe.
+
+Want to know which plan is best for you?
+2026-04-23 18:42:19,830 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:19,832 INFO agent.intent - Intent classified as greeting (The user message 'Maybe later' is a response to a previous question, indicating a lack of interest or a pause in the conversation, which is characteristic of a greeting.)
+2026-04-23 18:42:19,834 INFO root - User: Maybe later
+2026-04-23 18:42:19,834 INFO root - Assistant: Hey, great to have you here. I can help you find the best AutoStream plan in minutes - want pricing, features, or a quick recommendation?
+2026-04-23 18:42:19,998 INFO httpx - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 18:42:19,999 INFO agent.intent - Intent classified as high_intent (shows purchase intent or signup readiness)
+2026-04-23 18:42:20,001 INFO root - User: I want to sign up now
+2026-04-23 18:42:20,001 INFO root - Assistant: Awesome choice, let's get you set up. What is your full name?
+2026-04-23 18:42:20,004 INFO root - User: Mike
+2026-04-23 18:42:20,004 INFO root - Assistant: Perfect, you are one step away. What is your best email address?
+2026-04-23 18:42:20,007 INFO root - User: mike@mail.com
+2026-04-23 18:42:20,007 INFO root - Assistant: Great. Which platform are you focused on right now (Instagram, YouTube, or TikTok)?
+2026-04-23 18:42:20,010 INFO agent.tools - Lead captured successfully: Mike, mike@mail.com, TikTok
+2026-04-23 18:42:20,010 INFO root - User: TikTok
+2026-04-23 18:42:20,010 INFO root - Assistant: Excellent, your details are in. Our team will reach out shortly and help you pick the fastest path to results.
